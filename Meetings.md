@@ -2,6 +2,10 @@ Cadence:
 
 - Fortnightly
 
+Duration:
+
+- 30mins
+
 Timezone for call is:
 - Thursday: Melbourne 1600, Hyderabad 1130, London 0700, Berlin 0800, New York 0200
 - Wednesday: Los Angeles 2300
