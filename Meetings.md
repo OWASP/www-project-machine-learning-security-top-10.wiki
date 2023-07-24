@@ -7,8 +7,8 @@
 - 30mins
 
 ## Meeting Time:
-- Thursday: Melbourne 1300, Hyderabad 1030, London 0600, Berlin 0700, New York 0100
 - Wednesday: Los Angeles 2200
+- Thursday: New York 0100, London 0600, Berlin 0700, Hyderabad 1030, Melbourne 1500
 
 ## Meeting Invite
 
