@@ -46,24 +46,23 @@ and choosing "Suggestion for Improvement" from the 'Type' dropdown category.
 
 ### Pull Requests
 
-We welcome code contributions! If you want to add a new feature or fix a bug,
-follow these steps:
+We welcome code contributions! If you want to fix an issue or suggestion a new
+enhancement, we ask that you follow these steps:
 
+- Ensure you have configured Github
+  [with your signing key](https://docs.github.com/en/authentication/managing-commit-signature-verification/telling-git-about-your-signing-key)
+  and have verified you are
+  [signing your Git commits](https://docs.github.com/en/authentication/managing-commit-signature-verification/signing-commits)
 - Fork the repository to your GitHub account. You are more than welcome to fork
   the OWASP Machine Learning Security Top 10, but please abide by the Creative
   Commons BY-SA 4.0 license.
-- Create a new branch for your feature or fix.
+- Create a new branch for your feature or fix off the 'develop' branch.
 - Make your changes and commit them with descriptive messages.
 - Push your changes to your fork.
-- Submit a pull request (PR) to our repository's main branch.
+- Submit a pull request (PR) to our repository's 'develop' branch.
 
 Documentation: Improving our documentation is highly valuable. If you notice
 something unclear or missing, please submit a documentation PR.
-
-# Guidelines
-
-To ensure smooth collaboration and maintain code quality, please follow these
-guidelines when submitting code:
 
 ### Commit Messages
 
