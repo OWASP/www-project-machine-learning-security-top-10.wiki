@@ -12,7 +12,7 @@ There are several ways you can contribute to our project:
 If you find a bug or encounter an issue, please open up an [issue](https://github.com/OWASP/www-project-machine-learning-security-top-10/issues). Before submitting a new issue, make sure you search for existing ones to avoid duplication.
 
 ## Feature Requests: 
-If you have a feature idea or enhancement suggestion, feel free to create an [issue](https://github.com/OWASP/www-project-machine-learning-security-top-10/issues) with the "Feature Request" label.
+If you have a feature idea or enhancement suggestion, feel free to create an [issue](https://github.com/OWASP/www-project-machine-learning-security-top-10/issues) with the "Enhancement" label.
 
 ## Pull Requests: 
 We welcome code contributions! If you want to add a new feature or fix a bug, follow these steps:
