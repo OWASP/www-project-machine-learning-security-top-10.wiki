@@ -1,34 +1,76 @@
-# Contributing Guidelines
+# Contribution Guidelines
 
-Welcome to OWASP's Machine Learning Security Top 10! We are thrilled that you are interested in contributing to our open-source project. By following these guidelines, you can help us maintain a welcoming and collaborative community for everyone.
+Thank you for your interest in contributing to the OWASP Machine Learning
+Security Top 10! We are thrilled that you are interested in improving the
+quality of our project. By following these guidelines, you can help us maintain
+a welcoming and collaborative community for everyone.
 
-# Code of Conduct
-Before you start contributing, please read and abide by our [Code of Conduct](https://github.com/OWASP/www-project-machine-learning-security-top-10/blob/master/CODE_OF_CONDUCT.md). We expect all contributors to treat each other with respect and create a positive and inclusive environment.
+## Code of Conduct
 
-# Ways to Contribute
+Before you start contributing, please read and abide by our
+[Code of Conduct](https://github.com/OWASP/www-project-machine-learning-security-top-10/blob/master/CODE_OF_CONDUCT.md).
+We expect all contributors to treat each other with respect and create a
+positive and inclusive environment.
+
+## Ways to Contribute
+
 There are several ways you can contribute to our project:
 
-## Reporting Bugs: 
-If you find a bug or encounter an issue, please open up an [issue](https://github.com/OWASP/www-project-machine-learning-security-top-10/issues). Before submitting a new issue, make sure you search for existing ones to avoid duplication.
+### Participate in Discussions
 
-## Feature Requests: 
-If you have a feature idea or enhancement suggestion, feel free to create an [issue](https://github.com/OWASP/www-project-machine-learning-security-top-10/issues) with the "Enhancement" label.
+Our project uses several forms of communication to allow contributors to choose
+their preference:
 
-## Pull Requests: 
-We welcome code contributions! If you want to add a new feature or fix a bug, follow these steps:
+- [Google Group](https://groups.google.com/u/1/a/owasp.org/g/project-machine-learning-security-top-ten)
+- [Join the OWASP Slack group](https://owasp.org/slack/invite) and the
+  [#project-mlsec-top-10 channel](https://owasp.slack.com/archives/C04PESBUWRZ)
+- [Github Discussions](https://github.com/OWASP/www-project-machine-learning-security-top-10/discussions)
 
-- Fork the repository to your GitHub account. You are more than welcome to fork the OWASP Machine Learning Security Top 10, but please abide by the Creative Commons BY-SA 4.0 license.
+Contributors are encouraged to introduce themselves, and ask questions in the
+discussion groups.
+
+### Reporting Document and Website Issues
+
+Issues with documentation and the project website can be reported using the
+[following form](https://github.com/OWASP/www-project-machine-learning-security-top-10/issues/new?assignees=shsingh&labels=issues/general,issues/triage&projects=&template=feedback-report.yaml&title=[FEEDBACK]:+)
+and choosing either "Documentation Issue Report" or "Website Issue Report" from
+the 'Type' dropdown category.
+
+### Suggestions for Enhancements
+
+If you have a idea or suggestion for an enhancement, feel free to use the
+[enhancement request form](https://github.com/OWASP/www-project-machine-learning-security-top-10/issues/new?assignees=shsingh&labels=issues/general,issues/triage&projects=&template=feedback-report.yaml&title=[FEEDBACK]:+)
+and choosing "Suggestion for Improvement" from the 'Type' dropdown category.
+
+## Github Information
+
+### Pull Requests
+
+We welcome code contributions! If you want to add a new feature or fix a bug,
+follow these steps:
+
+- Fork the repository to your GitHub account. You are more than welcome to fork
+  the OWASP Machine Learning Security Top 10, but please abide by the Creative
+  Commons BY-SA 4.0 license.
 - Create a new branch for your feature or fix.
 - Make your changes and commit them with descriptive messages.
 - Push your changes to your fork.
 - Submit a pull request (PR) to our repository's main branch.
 
-Documentation: Improving our documentation is highly valuable. If you notice something unclear or missing, please submit a documentation PR.
+Documentation: Improving our documentation is highly valuable. If you notice
+something unclear or missing, please submit a documentation PR.
 
 # Guidelines
-To ensure smooth collaboration and maintain code quality, please follow these guidelines when submitting code:
-### Commit Messages: 
-Write clear and concise commit messages that describe the changes made in the commit.
 
-### Code Review: 
-Be open to feedback during the code review process. Address the feedback promptly and make necessary changes if requested.
+To ensure smooth collaboration and maintain code quality, please follow these
+guidelines when submitting code:
+
+### Commit Messages
+
+Write clear and concise commit messages that describe the changes made in the
+commit.
+
+### Code Review
+
+Be open to feedback during the code review process. Address the feedback
+promptly and make necessary changes if requested.
