@@ -32,7 +32,7 @@ discussion groups.
 ### Reporting Issues
 
 Issues with documentation and the project website can be reported using the
-[following form](https://github.com/OWASP/www-project-machine-learning-security-top-10/issues/new?assignees=shsingh&labels=issues/general,issues/triage&projects=&template=feedback-report.yaml&title=[FEEDBACK]:+)
+[issue reporting form](https://github.com/OWASP/www-project-machine-learning-security-top-10/issues/new?assignees=shsingh&labels=issues/general,issues/triage&projects=&template=feedback-report.yaml&title=[FEEDBACK]:+)
 and choosing either "Documentation Issue Report" or "Website Issue Report" from
 the 'Type' dropdown category.
 
