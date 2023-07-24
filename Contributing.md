@@ -53,16 +53,14 @@ enhancement, we ask that you follow these steps:
   [with your signing key](https://docs.github.com/en/authentication/managing-commit-signature-verification/telling-git-about-your-signing-key)
   and have verified you are
   [signing your Git commits](https://docs.github.com/en/authentication/managing-commit-signature-verification/signing-commits)
-- Fork the repository to your GitHub account. You are more than welcome to fork
-  the OWASP Machine Learning Security Top 10, but please abide by the Creative
-  Commons BY-SA 4.0 license.
-- Create a new branch for your feature or fix off the 'develop' branch.
-- Make your changes and commit them with descriptive messages.
-- Push your changes to your fork.
+- Fork the repository to your GitHub account.
+  - You are more than welcome to fork the OWASP Machine Learning Security Top
+    10, but please abide by the Creative Commons BY-SA 4.0 license.
+- Create a new branch for your fix or enhancement off the 'develop' branch.
+- Make your changes and sign your commit with a concise title and descriptive
+  comment.
+- Push your changes to your repository's fork.
 - Submit a pull request (PR) to our repository's 'develop' branch.
-
-Documentation: Improving our documentation is highly valuable. If you notice
-something unclear or missing, please submit a documentation PR.
 
 ### Commit Messages
 
