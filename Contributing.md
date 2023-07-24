@@ -29,14 +29,14 @@ their preference:
 Contributors are encouraged to introduce themselves, and ask questions in the
 discussion groups.
 
-### Reporting Document and Website Issues
+### Reporting Issues
 
 Issues with documentation and the project website can be reported using the
 [following form](https://github.com/OWASP/www-project-machine-learning-security-top-10/issues/new?assignees=shsingh&labels=issues/general,issues/triage&projects=&template=feedback-report.yaml&title=[FEEDBACK]:+)
 and choosing either "Documentation Issue Report" or "Website Issue Report" from
 the 'Type' dropdown category.
 
-### Suggestions for Enhancements
+### Suggesting Enhancements
 
 If you have a idea or suggestion for an enhancement, feel free to use the
 [enhancement request form](https://github.com/OWASP/www-project-machine-learning-security-top-10/issues/new?assignees=shsingh&labels=issues/general,issues/triage&projects=&template=feedback-report.yaml&title=[FEEDBACK]:+)
