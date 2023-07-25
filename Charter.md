@@ -49,4 +49,4 @@ Project Contributors will:
 
 --
 
-_**Note:**  This page is a mirror of [CONTRIBUTING.md](https://github.com/OWASP/www-project-machine-learning-security-top-10/blob/master/CHARTER.md), please provide feedback and improvements via a [Pull Request (PR)](https://github.com/OWASP/www-project-machine-learning-security-top-10/pulls)_
+_**Note:**  This page is a mirror of [CHARTER.md](https://github.com/OWASP/www-project-machine-learning-security-top-10/blob/master/CHARTER.md), please provide feedback and improvements via a [Pull Request (PR)](https://github.com/OWASP/www-project-machine-learning-security-top-10/pulls)_
