@@ -71,3 +71,10 @@ commit.
 
 Be open to feedback during the code review process. Address the feedback
 promptly and make necessary changes if requested.
+
+<br>
+<br>
+
+--
+
+_**Note:**  This page is a mirror of [CONTRIBUTING.md](https://github.com/OWASP/www-project-machine-learning-security-top-10/blob/master/CONTRIBUTING.md), please provide feedback and improvements via a [Pull Request (PR)](https://github.com/OWASP/www-project-machine-learning-security-top-10/pulls)_
