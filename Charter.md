@@ -43,3 +43,10 @@ Project Leaders will:
 Project Contributors will:
 
 - Follow and adhere to the [code of conduct](https://github.com/OWASP/www-project-machine-learning-security-top-10/blob/master/CODE_OF_CONDUCT.md)
+
+<br>
+<br>
+
+--
+
+_**Note:**  This page is a mirror of [CONTRIBUTING.md](https://github.com/OWASP/www-project-machine-learning-security-top-10/blob/master/CHARTER.md), please provide feedback and improvements via a [Pull Request (PR)](https://github.com/OWASP/www-project-machine-learning-security-top-10/pulls)_
