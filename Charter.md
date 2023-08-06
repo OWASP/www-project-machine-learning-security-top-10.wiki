@@ -2,10 +2,7 @@
 
 ## Purpose
 
-The primary aim of of the OWASP Machine Learning Security Top 10 project
-is to deliver a standard awareness document for developers and application
-security practitioners. As such, a major goal of this project is to develop
-a high quality deliverable, reviewed by industry peers.
+The primary aim of of the OWASP Machine Learning Security Top 10 project is to deliver an overview of the top 10 security issues of machine learning systems. As such, a major goal of this project is to develop a high quality deliverable, reviewed by industry peers.
 
 ## Target Audience
 
@@ -19,14 +16,7 @@ domains.
 
 ## Scope
 
-This project will provide an awareness document that lists the risks
-associated with machine learning systems. Due to the rapid adoption
-of machine learning systems, there are related projects within
-OWASP and other organisations, that may have narrower or broader
-scope than this project. As an example, while adversarial attacks
-is a category of threats, this project will also cover
-non-adversarial scenarios, such as security hygiene of
-machine learning operational and engineering workflows.
+This project will provide an overview of the top 10 security issues of machine learning systems. Due to the rapid adoption of machine learning systems, there are related projects within OWASP and other organisations, that may have narrower or broader scope than this project. As an example, while adversarial attacks is a category of threats, this project will also cover non-adversarial scenarios, such as security hygiene of machine learning operational and engineering workflows.
 
 ## Governance
 
