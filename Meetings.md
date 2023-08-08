@@ -16,5 +16,9 @@
 
 ## Previous Meeting Notes
 
+- [02-August-2023](https://github.com/OWASP/www-project-machine-learning-security-top-10/issues/42) 
+  - [Recording](https://www.youtube.com/watch?v=x9s1KOvRrAw&list=PL97Ut7fX2vVld4Cv8vMTXpa_ngqSLqh39)
+- [25-July-2023 - 30-July 2023](https://github.com/OWASP/www-project-machine-learning-security-top-10/issues/28)
 - [20-July-2023](https://github.com/OWASP/www-project-machine-learning-security-top-10/issues/7)
+
 
