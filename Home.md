@@ -4,7 +4,7 @@ Welcome to the wiki for the OWASP Machine Learning Security Top 10 project!
 
 ## Project Information
 
-The current stable release of the Top 10 list is on the [OWASP Project Website](https://owasp.org/www-project-machine-learning-security-top-10/)
+The current version of the Top 10 list is in draft and available on the [OWASP Project Website](https://owasp.org/www-project-machine-learning-security-top-10/)
 
 ## Project Details
 
