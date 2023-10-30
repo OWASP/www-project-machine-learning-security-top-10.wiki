@@ -12,7 +12,7 @@ The tasks are broken into:
 
 There are administration tasks for the project which involve tasks not related specific to any of the Top 10 risks or any other content.
 
-- [Current list of project admin tasks](https://github.com/orgs/mltop10-info/projects/2/views/2)
+- [Help wanted for Project Admin](https://github.com/orgs/mltop10-info/projects/2/views/2)
 
 ## MLTOP10 Risks
 
